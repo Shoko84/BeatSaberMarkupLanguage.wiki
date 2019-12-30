@@ -1,0 +1,13 @@
+# Properties
+- text<br>Value: `string`<br>Descrption: Text for setting label
+- on-change<br>Value: `UIAction(int/float)`<br>Descrption: Fires event on change even if not applying value
+- value<br>Value: `UIValue;int/float`<br>Descrption: Associated variable, gets and sets value from this variable.
+- initial-value<br>Value: `int/float`<br>Descrption: If you don't need an associated variable you can use this to set the inital value.
+- set-event<br>Value: `event`<br>Default: `apply`<br>Descrption: sets `value` when event is received.
+- get-event<br>Value: `event`<br>Default: `cancel`<br>Descrption: receives `value` when event is received
+- apply-on-change<br>Value: `bool`<br>Descrption: sets `value` on every change even without receiving a set-event
+- increment<br>Value: `int/float`<br>Descrption: How much value will increase per notch on the slider
+- min<br>Value: `int/float`<br>Descrption: Smallest slider value
+- max<br>Value: `int/float`<br>Descrption: Biggest slider value
+- integer-only<br>Value: `bool`<br>Descrption: Determines whether this slider is an integer or a float slider, all values that say int/float depend on this
+- formatter<br>Value: `UIAction(int/float);string`<br>Descrption: If you want to output a more pleasant representation of your value you such as a percentage or anything you can use this.

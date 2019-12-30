@@ -14,7 +14,7 @@ A boolean component used for the `Mods settings`, should be only used for settin
 </scrollable-settings-container>
 ```
 ```csharp
-public class ExampleSettingsViewController : PersistentSingleton<ExampleSettingsViewController >
+public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
 

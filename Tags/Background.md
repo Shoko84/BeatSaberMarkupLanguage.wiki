@@ -10,10 +10,15 @@ A generic container.
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
 # Example Usage
 ```xml
-<horizontal pad='10'>
-    <background bg='round-rect-panel'>
-        <text text='I am inside!'></text>
-     </background>
+<horizontal pad='45'>
+  <background bg='round-rect-panel'>
+    <text align='Center' text='Inside!'></text>
+  </background>
+  <text align='Center' text='Outside..'></text>
+  <background bg='round-rect-panel'>
+    <text align='Center' text='Inside!'></text>
+  </background>
+  <text align='Center' text='Outside..'></text>
 </horizontal>
 ```
-This example will display `I am inside!` inside a background.
+This example will display some texts inside or outside background components.

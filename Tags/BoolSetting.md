@@ -28,4 +28,4 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
     }
 }
 ```
-This example shows how you can display a boolean in the `Mods settings` panel.
+This example shows how you can display a boolean component in the `Mods settings` panel.

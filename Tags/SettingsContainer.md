@@ -16,4 +16,4 @@ Should be only used for settings purposes.
   .. whatever settings components you want inside ..
 <settings-container>
 ```
-This example shows how you can display a scrollable settings container in the `Mods settings` panel.
+This example shows how you can display a generic settings container in the `Mods settings` panel.

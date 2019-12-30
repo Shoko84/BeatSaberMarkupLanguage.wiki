@@ -22,7 +22,7 @@
     * [ListSetting](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/ListSetting)
     * [ListSliderSetting](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/ListSliderSetting)
     * [PageButton](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/PageButton)
-    * [ScrollableSettingsContainer](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/ScrollableSettingsContainer)
+    * [ScrollableSettingsContainer](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/ScrollableSettingsContainer)
     * [SettingsContainer](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/SettingsContainer)
     * [SliderSetting](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/SliderSetting)
     * [StringSetting](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/StringSetting)

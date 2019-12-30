@@ -1,5 +1,5 @@
 # Description
-Adds a checkbox (boolean) for the `Mods settings`, should be only used for settings purposes.
+Adds a checkbox _(boolean)_ for the `Mods settings`, should be only used for settings purposes.
 # Tag Aliases
 - `bool-setting`
 # Components

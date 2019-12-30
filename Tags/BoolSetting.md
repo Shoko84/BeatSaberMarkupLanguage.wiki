@@ -1,5 +1,5 @@
 # Description
-A component used for the `Mods settings`, should be only used for settings purposes.
+A boolean component used for the `Mods settings`, should be only used for settings purposes.
 # Tag Aliases
 - `bool-setting`
 # Components
@@ -7,9 +7,25 @@ A component used for the `Mods settings`, should be only used for settings purpo
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
 - [BoolSetting](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/BoolSetting-Properties)
 # Example Usage
-```xml  
+`example.bsml`
+```xml
 <scrollable-settings-container>
-  <bool-setting text='bool test' value='bool-test'></bool-setting>
+  <bool-setting text='Cool switch' value='cool-switch'></bool-setting>
 </scrollable-settings-container>
 ```
-This example will display `I am inside!` inside a background.
+```csharp
+public class ExampleSettingsViewController : PersistentSingleton<ExampleSettingsViewController >
+{
+    public override string ResourceName => "Path.To.Resource.example.bsml";
+
+    [UIValue("cool-switch")]
+    private bool coolSwitch = true;
+
+    [UIAction("#apply")]
+    public void OnApply()
+    {
+        Logger.log.Info($"cool-switch value applied, now: {coolSwitch}");
+    }
+}
+```
+This example shows how you can display a boolean in the `Mods settings` panel.

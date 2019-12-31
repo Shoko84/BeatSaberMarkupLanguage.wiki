@@ -1,3 +1,7 @@
+# Description
+Displays a list
+
+_Mainly used as a settings component for the `Mods settings` but it can be used in regular panel as well_
 # Tag Aliases
 - `list-setting`
 # Components

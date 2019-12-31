@@ -1,5 +1,5 @@
 # Description
-A generic container.
+A generic container
 # Tag Aliases
 - `bg`
 - `background`

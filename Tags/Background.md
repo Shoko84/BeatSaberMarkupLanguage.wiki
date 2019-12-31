@@ -12,7 +12,7 @@ A generic container
 ```xml
 <vertical child-control-height='false'>
   <horizontal bg='panel-top' pad-left='15' pad-right='15' horizontal-fit='PreferredSize'>
-    <text text='Buttons' align='Center' font-size='8'/>
+    <text text='Background' align='Center' font-size='8'/>
   </horizontal>
   <horizontal pad='25'>
     <background bg='round-rect-panel'>

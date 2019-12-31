@@ -14,6 +14,8 @@ Should be only used for settings purposes.
 ```xml
 <settings-container>
   .. whatever settings components you want inside ..
+  <bool-setting text='Cool switch' value='cool-switch'></bool-setting>
+  <string-setting text='Nice text' value='nice-text'></string-setting>
 <settings-container>
 ```
 This example shows how you can display a generic settings container in the `Mods settings` panel.

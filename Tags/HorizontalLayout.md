@@ -1,5 +1,5 @@
 # Description
-An horizontal container
+A horizontal container
 # Tag Aliases
 - `horizontal`
 # Components

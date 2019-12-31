@@ -1,5 +1,5 @@
 # Description
-An grid container
+A grid container
 # Tag Aliases
 - `grid`
 # Components

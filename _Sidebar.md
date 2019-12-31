@@ -13,6 +13,7 @@
     * [BottomButtonPanel](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/BottomButtonPanel)
     * [Button](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/Button)
     * [ClickableText](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/ClickableText)
+    * [CustomList](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/CustomList)
     * [DropdownListSetting](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/DropdownListSetting)
     * [GridLayout](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/GridLayout)
     * [HorizontalLayout](https://github.com/Shoko84/BeatSaberMarkupLanguage/wiki/HorizontalLayout)

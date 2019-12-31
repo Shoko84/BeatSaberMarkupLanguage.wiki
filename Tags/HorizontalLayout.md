@@ -27,3 +27,4 @@ An horizontal container
 ```csharp
 
 ```
+This example will display some components contained inside a horizontal container

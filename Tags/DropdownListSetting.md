@@ -1,5 +1,7 @@
 # Description
-Adds a dropdown _(list)_ for the `Mods settings`, should be only used for settings purposes.
+Adds a dropdown _(list)_
+
+_Mainly used as a settings component for the `Mods settings` but it can be used in regular panel as well_
 # Tag Aliases
 - `dropdown-list-setting`
 # Components

@@ -28,7 +28,6 @@ An grid container
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
-    private string[] words = new string[] { "Well yes", "Well no", "Well maybe" }
 
     [UIParams]
     private BSMLParserParams parserParams;

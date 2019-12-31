@@ -1,5 +1,5 @@
 # Description
-Adds a dropdown _(list)_
+Display a dropdown
 
 _Mainly used as a settings component for the `Mods settings` but it can be used in regular panel as well_
 # Tag Aliases

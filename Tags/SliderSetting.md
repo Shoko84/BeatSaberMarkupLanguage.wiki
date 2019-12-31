@@ -10,7 +10,7 @@ Adds a slider for the `Mods settings`, should be only used for settings purposes
 `example.bsml`
 ```xml
 <scrollable-settings-container>
-  <slider-setting text='IQ' min='0' max='220' increment='5' value='iq-value' integer-only='true' formatter='format' />
+  <slider-setting text='IQ value' min='0' max='220' increment='5' value='iq-value' integer-only='true' />
 </scrollable-settings-container>
 ```
 ```csharp

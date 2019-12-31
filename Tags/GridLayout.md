@@ -1,3 +1,5 @@
+# Description
+An grid container
 # Tag Aliases
 - `grid`
 # Components
@@ -6,3 +8,42 @@
 - [GridLayoutGroup](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/GridLayoutGroup-Properties)
 - [LayoutGroup](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/LayoutGroup-Properties)
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
+# Example Usage
+`example.bsml`
+```xml
+<vertical child-control-height='false'>
+  <horizontal bg='panel-top' pad-left='15' pad-right='15' horizontal-fit='PreferredSize'>
+    <text text='Grid' align='Center' font-size='8'/>
+  </horizontal>
+  <horizontal horizontal-fit='PreferredSize'>
+    <grid cell-size-y='9' cell-size-x='36' spacing-x='2' spacing-y='2' align='Center'>
+      <macro.for-each items='buttons'>
+        <button id='menu-button' pref-width='36' pref-height='9' text='~text' on-click='button-click'></button>
+      </macro.for-each>
+    </grid>
+  </horizontal>
+</vertical>
+```
+```csharp
+public class TestViewController : BSMLResourceViewController
+{
+    public override string ResourceName => "Path.To.Resource.example.bsml";
+    private string[] words = new string[] { "Well yes", "Well no", "Well maybe" }
+
+    [UIParams]
+    private BSMLParserParams parserParams;
+    
+    [UIValue("buttons")]
+    private List<object> buttons = Enumerable.Range(1, 12)
+                                             .Select(i => {
+                                                 if (i == 1)
+                                                     Random.InitState((int)DateTime.Now.Ticks);
+                                                 var nthUniverse = Random.Range(0, 100);
+                                                 return new MenuButton($"Universe {nthUniverse}!", "", () => Logger.log.Info($"You entered the universe {nthUniverse}")) as object;
+                                             }).ToList();
+
+    [UIAction("#apply")]
+    public void OnApply() { }
+}
+```
+This example will display some buttons inside a grid logging some information.

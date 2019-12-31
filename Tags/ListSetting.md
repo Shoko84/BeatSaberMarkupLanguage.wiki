@@ -8,3 +8,29 @@ _Mainly used as a settings component for the `Mods settings` but it can be used 
 - [LayoutElement](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/LayoutElement-Properties)
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
 - [ListSetting](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/ListSetting-Properties)
+# Example Usage
+`example.bsml`
+```xml
+<scrollable-settings-container>
+  <list-setting text='Best modders' value='list-choice' choices='list-options' />
+</scrollable-settings-container>
+```
+```csharp
+public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
+{
+    public override string ResourceName => "Path.To.Resource.example.bsml";
+
+    [UIValue("list-options")]
+    private List<object> options = new object[] { "brian", "Auros", "Kyle", "loliPantsu" }.ToList();
+
+    [UIValue("list-choice")]
+    private string listChoice = "brian";
+
+    [UIAction("#apply")]
+    public void OnApply()
+    {
+        Logger.log.Info($"list-choice value applied, now: {listChoice}");
+    }
+}
+```
+This example shows how you can display a list component in the `Mods settings` panel.

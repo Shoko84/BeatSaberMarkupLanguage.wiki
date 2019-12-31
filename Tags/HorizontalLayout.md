@@ -1,3 +1,5 @@
+# Description
+An horizontal container
 # Tag Aliases
 - `horizontal`
 # Components
@@ -7,3 +9,21 @@
 - [LayoutElement](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/LayoutElement-Properties)
 - [LayoutGroup](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/LayoutGroup-Properties)
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
+# Example Usage
+`example.bsml`
+```xml
+<vertical child-control-height='false'>
+  <horizontal bg='panel-top' pad-left='15' pad-right='15' horizontal-fit='PreferredSize'>
+    <text text='Buttons' align='Center' font-size='8'/>
+  </horizontal>
+  <horizontal horizontal-fit='PreferredSize' spacing='7'>
+    <text text='You can have'/>
+    <button text='a button'/>
+    <text text='or a list'/>
+    <list list-direction='Vertical' list-width='15' expand-cell='true'/>
+  </horizontal>
+</vertical>
+```
+```csharp
+
+```

@@ -1,3 +1,5 @@
+# Description
+Adds a dropdown _(list)_ for the `Mods settings`, should be only used for settings purposes.
 # Tag Aliases
 - `dropdown-list-setting`
 # Components
@@ -5,3 +7,29 @@
 - [LayoutElement](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/LayoutElement-Properties)
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
 - [DropDownListSetting](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/DropDownListSetting-Properties)
+# Example Usage
+`example.bsml`
+```xml
+<scrollable-settings-container>
+  <dropdown-list-setting text='Color stuff' value='list-choice' choices='list-options' />
+</scrollable-settings-container>
+```
+```csharp
+public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
+{
+    public override string ResourceName => "Path.To.Resource.example.bsml";
+
+    [UIValue("list-options")]
+    private List<object> options = new object[] { "Red", "Green", "Blue", "Pink" }.ToList();
+
+    [UIValue("list-choice")]
+    private string listChoice = "Green";
+
+    [UIAction("#apply")]
+    public void OnApply()
+    {
+        Logger.log.Info($"list-choice value applied, now: {listChoice}");
+    }
+}
+```
+This example shows how you can display a dropdown component in the `Mods settings` panel.

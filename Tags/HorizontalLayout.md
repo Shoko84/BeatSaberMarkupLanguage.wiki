@@ -14,7 +14,7 @@ An horizontal container
 ```xml
 <vertical child-control-height='false'>
   <horizontal bg='panel-top' pad-left='15' pad-right='15' horizontal-fit='PreferredSize'>
-    <text text='Buttons' align='Center' font-size='8'/>
+    <text text='Horizontal layout' align='Center' font-size='8'/>
   </horizontal>
   <horizontal horizontal-fit='PreferredSize' spacing='7'>
     <text text='You can have'/>

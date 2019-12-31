@@ -1,7 +1,7 @@
 # Description
-A generic container used for the `Mods settings`. For a scrollable container, please look at ScrollableSettingsContainer
+Displays a generic container. For a scrollable container, please look at ScrollableSettingsContainer
 
-Should be only used for settings purposes.
+_Mainly used as a settings component for the `Mods settings` but it can be used in a regular panel as well_
 # Tag Aliases
 - `settings-container`
 # Components

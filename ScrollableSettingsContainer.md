@@ -1,7 +1,7 @@
 # Description
-A scrollable container used for the `Mods settings`.
+Displays a scrollable container.
 
-Should be only used for settings purposes.
+_Mainly used as a settings component for the `Mods settings` but it can be used in regular panel as well_
 # Tag Aliases
 - `scrollable-settings-container`
 # Components

@@ -16,18 +16,18 @@ _Mainly used as a settings component for the `Mods settings` but it can be used 
 </scrollable-settings-container>
 ```
 ```csharp
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+
 public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
 
     [UIValue("iq-value")]
-    private int iqValue= 120;
+    private int iqValue = 120;
 
     [UIAction("#apply")]
-    public void OnApply()
-    {
-        Logger.log.Info($"iq-value value applied, now: {iqValue}");
-    }
+    public void OnApply() => Logger.log.Info($"iq-value value applied, now: {iqValue}");
 }
 ```
 This example shows how you can display a slider component in the `Mods settings` panel.

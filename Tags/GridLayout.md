@@ -25,6 +25,15 @@ A grid container
 </vertical>
 ```
 ```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.MenuButtons;
+using BeatSaberMarkupLanguage.Parser;
+using BeatSaberMarkupLanguage.ViewControllers;
+using Random = UnityEngine.Random;
+
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -40,9 +49,6 @@ public class TestViewController : BSMLResourceViewController
                                                  var nthUniverse = Random.Range(0, 100);
                                                  return new MenuButton($"Universe {nthUniverse}!", "", () => Logger.log.Info($"You entered the universe {nthUniverse}")) as object;
                                              }).ToList();
-
-    [UIAction("#apply")]
-    public void OnApply() { }
 }
 ```
 This example will display some buttons inside a grid logging some information.

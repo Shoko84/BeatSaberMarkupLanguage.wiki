@@ -1,5 +1,5 @@
 # Description
-A generic container with a Leaderboard style applied by default
+Displays a generic container with a Leaderboard style applied by default
 # Tag Aliases
 - `leaderboard`
 # Components

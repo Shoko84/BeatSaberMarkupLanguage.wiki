@@ -17,6 +17,11 @@ _Mainly used as a settings component for the `Mods settings` but it can be used 
 </scrollable-settings-container>
 ```
 ```csharp
+using System.Collections.Generic;
+using System.Linq;
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+
 public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -28,10 +33,7 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
     private string listChoice = "Green";
 
     [UIAction("#apply")]
-    public void OnApply()
-    {
-        Logger.log.Info($"list-choice value applied, now: {listChoice}");
-    }
+    public void OnApply() => Logger.log.Info($"list-choice value applied, now: {listChoice}");
 }
 ```
 This example shows how you can display a dropdown component in the `Mods settings` panel.

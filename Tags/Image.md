@@ -1,5 +1,5 @@
 # Description
-Displays an Image
+Displays an image
 # Tag Aliases
 - `image`
 # Components
@@ -20,6 +20,15 @@ Displays an Image
 </vertical>
 ```
 ```csharp
+using System;
+using System.Collections;
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+using BeatSaberMarkupLanguage.ViewControllers;
+using UnityEngine;
+using UnityEngine.Networking;
+using UnityEngine.UI;
+
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";

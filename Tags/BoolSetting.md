@@ -16,18 +16,21 @@ _Mainly used as a settings component for the `Mods settings` but it can be used 
 </scrollable-settings-container>
 ```
 ```csharp
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+
 public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
+
+    [UIParams]
+    private BSMLParserParams parserParams;
 
     [UIValue("cool-switch")]
     private bool coolSwitch = true;
 
     [UIAction("#apply")]
-    public void OnApply()
-    {
-        Logger.log.Info($"cool-switch value applied, now: {coolSwitch}");
-    }
+    public void OnApply() => Logger.log.Info($"cool-switch value applied, now: {coolSwitch}");
 }
 ```
 This example shows how you can display a boolean component in the `Mods settings` panel.

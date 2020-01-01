@@ -18,6 +18,10 @@ Display a scroll view with text inside
 </vertical>
 ```
 ```csharp
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+using BeatSaberMarkupLanguage.ViewControllers;
+
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";

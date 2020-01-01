@@ -1,7 +1,7 @@
 # Description
 A button container that will appear at the bottom of the panel.
 
-It only supports [Button](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/Button) components and will apply the same style as bottom buttons on the main menu.
+It only supports [Button] components and will apply the same style as bottom buttons on the main menu.
 # Tag Aliases
 - `bottom-button-panel`
 # Components

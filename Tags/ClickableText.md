@@ -27,6 +27,10 @@ Display a clickable text
 </vertical>
 ```
 ```csharp
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+using BeatSaberMarkupLanguage.ViewControllers;
+
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -39,9 +43,6 @@ public class TestViewController : BSMLResourceViewController
 
     [UIAction("link2-click-action")]
     private void AnotherLinkClickAction() => Logger.log.Info("No way, this one too!");
-
-    [UIAction("#apply")]
-    public void OnApply() { }
 }
 ```
 This example will display some clickable texts logging in the console different messages.

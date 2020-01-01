@@ -10,7 +10,6 @@ Display a vertical container
 - [LayoutGroup](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/LayoutGroup-Properties)
 - [RectTransform](https://github.com/monkeymanboy/BeatSaberMarkupLanguage/wiki/RectTransform-Properties)
 # Example Usage
-`example.bsml`
 ```xml
 <vertical child-control-height='false'>
   <horizontal bg='panel-top' pad-left='15' pad-right='15' horizontal-fit='PreferredSize'>

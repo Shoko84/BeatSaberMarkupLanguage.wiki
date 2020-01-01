@@ -30,6 +30,11 @@ Adds a clickable text that opens a submenu _(modal)_
 </scrollable-settings-container>
 ```
 ```csharp
+using System.Collections.Generic;
+using System.Linq;
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+
 public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -39,12 +44,6 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
 
     [UIValue("list-choice")]
     private string listChoice = "360";
-
-    [UIAction("#apply")]
-    public void OnApply()
-    {
-
-    }
 }
 ```
 This example shows how you can display a submenu and some interactable content in the `Mods settings` panel.

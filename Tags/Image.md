@@ -16,7 +16,7 @@ Displays an Image
     <text align='Center' text='May the force with you!'></text>
   </horizontal>
   <image id='image' size-delta-x='60.7' size-delta-y='34.15'/> 
-    <button id='load-btn' on-click='load-pic-action' text='Load pic'></button> 
+  <button id='load-btn' on-click='load-pic-action' text='Load pic'></button> 
 </vertical>
 ```
 ```csharp

@@ -14,6 +14,9 @@ A string component used for the `Mods settings`, should be only used for setting
 </scrollable-settings-container>
 ```
 ```csharp
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+
 public class ExampleSettingsController : PersistentSingleton<ExampleSettingsController>
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -22,10 +25,7 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
     private string niceText = "Some text";
 
     [UIAction("#apply")]
-    public void OnApply()
-    {
-        Logger.log.Info($"nice-textvalue applied, now: {niceText}");
-    }
+    public void OnApply() => Logger.log.Info($"nice-textvalue applied, now: {niceText}");
 }
 ```
 This example shows how you can display a string component in the `Mods settings` panel.

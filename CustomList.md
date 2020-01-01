@@ -29,6 +29,13 @@ Displays a list container with a template for each element you want to display
 </vertical>
 ```
 ```csharp
+using System.Collections.Generic;
+using System.Linq;
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.MenuButtons;
+using BeatSaberMarkupLanguage.Parser;
+using BeatSaberMarkupLanguage.ViewControllers;
+
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -40,8 +47,6 @@ public class TestViewController : BSMLResourceViewController
                                              .Select(i => {
                                                  return new MenuButton($"Choice " + i, "", () => Logger.log.Info($"You clicked the choice {i}! " + (i == 7 ? "Lucky one!" : "Try again.."))) as object;
                                              }).ToList();
-    [UIAction("#apply")]
-    public void OnApply() { }
 }
 ```
-This example will display a list container and its elements list contained in the script
+This example will display a list container and the list of its elements contained in the script.

@@ -27,6 +27,9 @@ Displays a list container
 </vertical>
 ```
 ```csharp
+using BeatSaberMarkupLanguage.Parser;
+using BeatSaberMarkupLanguage.ViewControllers;
+
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -35,9 +38,6 @@ public class TestViewController : BSMLResourceViewController
 
     [UIAction("click-action")]
     public void ClickedAction() => Logger.log.Info($"yeet");
-
-    [UIAction("#apply")]
-    public void OnApply() { }
 }
 ```
 This example will display a list container with different elements

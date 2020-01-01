@@ -26,6 +26,10 @@ Display a button
 </vertical>
 ```
 ```csharp
+using BeatSaberMarkupLanguage.Attributes;
+using BeatSaberMarkupLanguage.Parser;
+using BeatSaberMarkupLanguage.ViewControllers;
+
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
@@ -44,9 +48,6 @@ public class TestViewController : BSMLResourceViewController
 
     [UIAction("clock-btn-action")]
     private void ClockButtonAction() => Logger.log.Info("Clock!");
-
-    [UIAction("#apply")]
-    public void OnApply() { }
 }
 ```
 This example will display some buttons logging in the console their name.

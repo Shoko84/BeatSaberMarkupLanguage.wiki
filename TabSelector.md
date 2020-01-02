@@ -56,3 +56,5 @@ Generate buttons handling [Tab] items
 </bg>
 ```
 This example will display three tabs respectively with buttons, texts and clickable texts.
+
+![](https://i.imgur.com/gnJobep.png)

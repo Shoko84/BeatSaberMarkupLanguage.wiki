@@ -55,3 +55,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display a list container and its elements list contained in the script
+
+![](https://i.imgur.com/JOOeRaG.png)

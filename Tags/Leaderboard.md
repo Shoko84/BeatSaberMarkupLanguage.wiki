@@ -42,3 +42,5 @@ Displays a generic container with a Leaderboard style applied by default
 </vertical>
 ```
 This example will display some texts inside a leaderboard element.
+
+![](https://i.imgur.com/5nxtrXF.png)

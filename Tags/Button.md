@@ -51,3 +51,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display some buttons logging in the console their name.
+
+![](https://i.imgur.com/PVR1k9p.png)

@@ -13,7 +13,7 @@ _Mainly used as a settings component for the `Mods settings` but it can be used 
 # Example Usage
 ```xml  
 <scrollable-settings-container>
-  .. whatever settings components you want inside ..
+  <!--.. whatever settings components you want inside ..-->
   <bool-setting text='Cool switch' value='cool-switch'></bool-setting>
   <string-setting text='Nice text' value='nice-text'></string-setting>
 </scrollable-settings-container>

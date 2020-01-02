@@ -27,7 +27,7 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
     private BSMLParserParams parserParams;
 
     [UIValue("increment-comp")]
-    private bool incrementComp = -2f;
+    private float incrementComp = -2f;
 
     [UIAction("#apply")]
     public void OnApply() => Logger.log.Info($"beautiful-checkbox value applied, now: {incrementComp}");

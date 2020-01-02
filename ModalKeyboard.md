@@ -39,3 +39,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example shows how you can open a keyboard modal.
+
+![](https://i.imgur.com/Y7E0QDV.png)

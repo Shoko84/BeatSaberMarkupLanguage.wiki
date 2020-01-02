@@ -74,3 +74,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display two text page scrollviews vertically placed, one having a string without modification and the other one reversed.
+
+![](https://i.imgur.com/w2m6AAv.png)

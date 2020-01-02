@@ -27,3 +27,5 @@ A horizontal container
 </vertical>
 ```
 This example will display some components contained inside a horizontal container
+
+![](https://i.imgur.com/oFKhGKF.png)

@@ -36,3 +36,5 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
 }
 ```
 This example shows how you can display a checkbox in the `Mods settings` panel.
+
+![](https://i.imgur.com/A0qjeE7.png)

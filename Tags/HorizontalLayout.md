@@ -28,4 +28,4 @@ A horizontal container
 ```
 This example will display some components contained inside a horizontal container
 
-![](https://i.imgur.com/oFKhGKF.png)
+![](https://i.imgur.com/bJYA8ke.png)

@@ -39,3 +39,5 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
 }
 ```
 This example shows how you can display a generic settings container in the `Mods settings` panel.
+
+![](https://i.imgur.com/LRbTFEB.png)

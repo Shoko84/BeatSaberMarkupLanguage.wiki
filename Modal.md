@@ -33,3 +33,5 @@ A modal that can be opened up with UI events
 </bg>
 ```
 This example shows how you can interact with a modal with some buttons.
+
+![](https://i.imgur.com/YreCANE.png)

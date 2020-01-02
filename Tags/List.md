@@ -41,3 +41,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display a list container with different elements
+
+![](https://i.imgur.com/6ONngKx.png)

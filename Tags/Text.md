@@ -50,3 +50,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display a text randomized when clicking the main button.
+
+![](https://i.imgur.com/WVTYVtw.png)

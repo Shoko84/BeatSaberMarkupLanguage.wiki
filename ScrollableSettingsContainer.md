@@ -44,3 +44,5 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
 }
 ```
 This example shows how you can display a scrollable settings container in the `Mods settings` panel.
+
+![](https://i.imgur.com/VNoBOnI.png)

@@ -57,3 +57,5 @@ _Mainly used with a [TabSelector]_
 </bg>
 ```
 This example will display three tabs respectively with buttons, texts and clickable texts.
+
+![](https://i.imgur.com/gnJobep.png)

@@ -28,3 +28,5 @@ It only supports [Button] components and will apply the same style as bottom but
 </bg>
 ```
 This example will display how to use the BottomButtonPanel.
+
+![](https://i.imgur.com/vMCRlZ7.png)

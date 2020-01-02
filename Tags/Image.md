@@ -73,3 +73,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display an image uploaded from Imgur.
+
+![](https://i.imgur.com/RnAPXKL.png)

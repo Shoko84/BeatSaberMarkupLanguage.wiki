@@ -46,3 +46,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display some clickable texts logging in the console different messages.
+
+![](https://i.imgur.com/O14lO2d.png)

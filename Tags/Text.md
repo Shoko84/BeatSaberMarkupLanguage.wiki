@@ -35,7 +35,7 @@ using Random = UnityEngine.Random;
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
-    private string[] _words = new string[] { "Yes", "No", "Maybe" };
+    private string[] words = new string[] { "Yes", "No", "Maybe" };
 
     [UIParams]
     private BSMLParserParams parserParams;
@@ -44,7 +44,7 @@ public class TestViewController : BSMLResourceViewController
     private TextMeshProUGUI modifiedText;
 
     [UIAction("randomize-btn-action")]
-    private void RandomizeButtonAction() => modifiedText.text = _words[Random.Range(0, _words.Length)];
+    private void RandomizeButtonAction() => modifiedText.text = words[Random.Range(0, words.Length)];
 
     private void Awake() => Random.InitState((int)DateTime.Now.Ticks);
 }

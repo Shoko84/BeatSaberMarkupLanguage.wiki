@@ -37,3 +37,5 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
 }
 ```
 This example shows how you can display a dropdown component in the `Mods settings` panel.
+
+![](https://i.imgur.com/CCqXIa4.png)

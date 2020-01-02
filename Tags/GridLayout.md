@@ -52,3 +52,5 @@ public class TestViewController : BSMLResourceViewController
 }
 ```
 This example will display some buttons inside a grid logging some information.
+
+![](https://i.imgur.com/oFKhGKF.png)

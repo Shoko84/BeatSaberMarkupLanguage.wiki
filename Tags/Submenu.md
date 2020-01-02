@@ -47,3 +47,5 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
 }
 ```
 This example shows how you can display a submenu and some interactable content in the `Mods settings` panel.
+
+![](https://i.imgur.com/02b8R7Z.png)

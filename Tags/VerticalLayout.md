@@ -26,3 +26,5 @@ Display a vertical container
   </horizontal>
 </vertical>
 ```
+
+![](https://i.imgur.com/iI7NdgB.png)

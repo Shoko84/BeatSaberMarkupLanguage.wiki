@@ -25,7 +25,7 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
     private string niceText = "Some text";
 
     [UIAction("#apply")]
-    public void OnApply() => Logger.log.Info($"nice-textvalue applied, now: {niceText}");
+    public void OnApply() => Logger.log.Info($"nice-text value applied, now: {niceText}");
 }
 ```
 This example shows how you can display a string component in the `Mods settings` panel.

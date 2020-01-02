@@ -35,7 +35,7 @@ using Random = UnityEngine.Random;
 public class TestViewController : BSMLResourceViewController
 {
     public override string ResourceName => "Path.To.Resource.example.bsml";
-    private string[] words = new string[] { "Yes", "No", "Maybe" }
+    private string[] words = new string[] { "Yes", "No", "Maybe" };
 
     [UIParams]
     private BSMLParserParams parserParams;

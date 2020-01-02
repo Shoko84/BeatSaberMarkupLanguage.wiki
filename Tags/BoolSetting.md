@@ -34,3 +34,5 @@ public class ExampleSettingsController : PersistentSingleton<ExampleSettingsCont
 }
 ```
 This example shows how you can display a boolean component in the `Mods settings` panel.
+
+![](https://i.imgur.com/Mc9eivZ.png)
